@@ -21,10 +21,11 @@
 ### Latest from RecChaos
 
 <!-- recent starts -->
+- 1 Dec 2026 · [EXP-002 · Week 2 BPR](https://leninjacobregi.me/RecChaos/experiments/exp-002-week2-bpr/): BPR ties item-to-item, loses to 30-day popularity
+- 1 Dec 2026 · [Devlog · Day 2](https://leninjacobregi.me/RecChaos/devlog/day-02/)
 - 27 Nov 2026 · [EXP-001 · Week 1 baselines](https://leninjacobregi.me/RecChaos/experiments/exp-001-week1-baselines/): Item-to-item beats all-time popularity, loses to 30-day popularity
 - 27 Nov 2026 · [ADR-002 · Time windows and splits](https://leninjacobregi.me/RecChaos/decisions/ADR-002-time-windows/): accepted
 - 27 Nov 2026 · [ADR-001 · Dataset](https://leninjacobregi.me/RecChaos/decisions/ADR-001-dataset/): accepted
-- 27 Nov 2026 · [Devlog · Day 1](https://leninjacobregi.me/RecChaos/devlog/day-01/)
 <!-- recent ends -->
 
 Open to ML and recommender systems internships now, and full-time roles from 2027.  
